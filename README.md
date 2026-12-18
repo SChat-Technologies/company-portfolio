@@ -1,8 +1,8 @@
-# CodeBridge Technologies
+# SChat Technologies
 
 ### Turning Business Ideas Into Technology Solutions
 
-CodeBridge Technologies helps startups and businesses turn their ideas into practical software solutions.
+SChat Technologies helps startups and businesses turn their ideas into practical software solutions.
 
 We focus on understanding business requirements, planning projects and coordinating reliable software development.
 
@@ -41,7 +41,7 @@ Have a software project or business idea?
 
 Contact us:
 
-**Email:** codebridgetechnologies@gmail.com
+**Email:** schattechnologies@gmail.com
 
 **GitHub:** https://github.com/CodeBridge-Technologies
 
