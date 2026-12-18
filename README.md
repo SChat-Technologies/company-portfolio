@@ -43,7 +43,7 @@ Contact us:
 
 **Email:** schattechnologies@gmail.com
 
-**GitHub:** https://github.com/CodeBridge-Technologies
+**GitHub:** https://github.com/SChat-Technologies
 
 ---
 
