@@ -41,7 +41,7 @@ Have a software project or business idea?
 
 Contact us:
 
-**Email:** [Add your business email]
+**Email:** codebridgetechnologies@gmail.com
 
 **GitHub:** https://github.com/[your-organization]
 
