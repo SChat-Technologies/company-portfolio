@@ -43,7 +43,7 @@ Contact us:
 
 **Email:** codebridgetechnologies@gmail.com
 
-**GitHub:** https://github.com/[your-organization]
+**GitHub:** https://github.com/CodeBridge-Technologies
 
 ---
 
